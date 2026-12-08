@@ -415,7 +415,7 @@ No `LICENSE` file has been added to this repository yet. Please contact the auth
 
 ## 17. Author / Project Information
 
-- **Author**: `[Your Name / Team Name]`
+- **Author**: `[Tech Innovators]`
 - **GitHub**: [Mob-Imam-79](https://github.com/Mob-Imam-79)
 - **Repository**: [REST-API-Driven-Dynamic-Smart-Parking-Network](https://github.com/Mob-Imam-79/REST-API-Driven-Dynamic-Smart-Parking-Network)
-- **Institution / Course**: `[Optional Academic Institution / Department]`
+- **Institution / Course**: `[National Institute of Technology Patna]`

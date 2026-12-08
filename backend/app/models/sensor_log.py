@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
-from app.extensions import db
+from app.extensions import db, ModelInitMixin
 
-class SensorLog(db.Model):
+class SensorLog(ModelInitMixin, db.Model):
     __tablename__ = "sensor_logs"
 
     id = db.Column(db.Integer, primary_key=True)

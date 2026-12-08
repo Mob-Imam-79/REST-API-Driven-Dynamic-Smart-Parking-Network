@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
-from app.extensions import db
+from app.extensions import db, ModelInitMixin
 
-class RFIDCard(db.Model):
+class RFIDCard(ModelInitMixin, db.Model):
     __tablename__ = "rfid_cards"
 
     id = db.Column(db.Integer, primary_key=True)

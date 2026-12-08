@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
-from app.extensions import db
+from app.extensions import db, ModelInitMixin
 
-class ParkingSlot(db.Model):
+class ParkingSlot(ModelInitMixin, db.Model):
     __tablename__ = "parking_slots"
 
     id = db.Column(db.Integer, primary_key=True)

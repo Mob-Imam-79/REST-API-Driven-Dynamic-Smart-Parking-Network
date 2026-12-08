@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
-from app.extensions import db
+from app.extensions import db, ModelInitMixin
 
-class ActivityLog(db.Model):
+class ActivityLog(ModelInitMixin, db.Model):
     __tablename__ = "activity_logs"
 
     id = db.Column(db.Integer, primary_key=True)

@@ -1,0 +1,60 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Firmware local credentials & build artifacts
+firmware/smart_parking/config.h
+.pio/
+
+# Python
+venv/
+.venv/
+env/
+backend/venv/
+backend/env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+backend/.pytest_cache/
+.mypy_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local databases
+instance/
+backend/instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS & OS metadata
+.DS_Store
+**/.DS_Store
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.vscode/.browse.c_cpp.db*
+
+# Temporary files
+*.tmp
+*.bak
+logs/
